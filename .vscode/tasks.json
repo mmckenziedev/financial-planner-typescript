@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build backend",
+      "type": "shell",
+      "command": "npm run build -w backend",
+      "problemMatcher": "$tsc",
+      "group": "build"
+    },
+    {
+      "label": "build frontend",
+      "type": "shell",
+      "command": "npm run build -w frontend",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "watch backend",
+      "type": "shell",
+      "command": "npm run dev -w backend",
+      "problemMatcher": "$tsc-watch",
+      "isBackground": true,
+      "group": "build"
+    },
+    {
+      "label": "watch frontend",
+      "type": "shell",
+      "command": "npm run dev -w frontend",
+      "problemMatcher": [],
+      "isBackground": true,
+      "group": "build"
+    },
+    {
+      "label": "test backend",
+      "type": "shell",
+      "command": "npm test -w backend",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "test frontend",
+      "type": "shell",
+      "command": "npm test -w frontend",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "test all",
+      "type": "shell",
+      "command": "npm test",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Ignore artifacts:
+build
+coverage
+
+# Ignore lockfiles to avoid formatting-only diffs
+package-lock.json
